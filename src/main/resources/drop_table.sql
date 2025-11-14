@@ -6,3 +6,4 @@ drop table keyword cascade ;
 drop table ingredient cascade ;
 drop table like_recipe cascade ;
 drop table like_review cascade ;
+drop table instructions cascade ;
